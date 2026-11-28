@@ -126,7 +126,7 @@ article.chroma-card:active {
 }
 
 .chroma-mono {
-  filter: grayscale(var(--chroma-gray)) brightness(calc(1 - var(--chroma-dim)));
+  filter: none;
 }
 
 .chroma-color {
