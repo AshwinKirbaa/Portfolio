@@ -57,9 +57,9 @@
     },
     {
       id: 'hackerrank-orchestrate',
-      image: 'assets/certificates/hackerrank-orchestrate-rank-1134.png',
+      image: 'assets/certificates/hackerrank-orchestrate-rank-2010.png',
       title: 'HACKERRANK ORCHESTRATE',
-      badge: 'SEPTEMBER 2026 / RANK #1,134',
+      badge: 'OCTOBER 2026 / RANK #2,010',
       subtitle: 'Autonomous AI Agent Challenge',
       accent: '#00ea64',
       aspectRatio: '16 / 11'
@@ -96,7 +96,7 @@
       image: 'assets/certificates/gemini-quiz-war.png',
       title: 'GEMINI QUIZ WAR',
       badge: '2026 / PARTICIPATION',
-      subtitle: 'Google Gemini Hackathon & Challenge',
+      subtitle: 'DecodeP × Unstop Gemini Challenge',
       accent: '#9d72ff',
       aspectRatio: '16 / 11'
     },
@@ -107,6 +107,15 @@
       badge: '14–15 NOVEMBER 2026 / SOLVER',
       subtitle: 'Galactic Problem Solver Recognition',
       accent: '#4facfe',
+      aspectRatio: '16 / 11'
+    },
+    {
+      id: 'google-game-on',
+      image: 'assets/certificates/google-game-on-gemini.png',
+      title: 'GOOGLE — GAME ON',
+      badge: '22 NOVEMBER 2026 / PRODUCT TRIAL',
+      subtitle: 'Google Student Ambassador Program',
+      accent: '#4285f4',
       aspectRatio: '16 / 11'
     }
   ];

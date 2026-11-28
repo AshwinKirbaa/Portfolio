@@ -52,12 +52,12 @@
       aspectRatio: 1.363
     },
     {
-      src: 'assets/certificates/hackerrank-orchestrate-rank-1134.png',
-      alt: 'HackerRank Orchestrate Rank 1134 Certificate',
+      src: 'assets/certificates/hackerrank-orchestrate-rank-2010.png',
+      alt: 'HackerRank Orchestrate Rank 2010 Certificate',
       title: 'HackerRank Orchestrate',
-      subtitle: 'Final Rank #1,134 · AI Agent',
+      subtitle: 'Final Rank #2,010 · AI Agent',
       anchor: 'hackerrank-orchestrate',
-      aspectRatio: 1.466
+      aspectRatio: 1.469
     },
     {
       src: 'assets/certificates/hackerrank-frontend-react.png',
@@ -87,9 +87,9 @@
       src: 'assets/certificates/gemini-quiz-war.png',
       alt: 'Gemini Quiz War Certificate',
       title: 'Gemini Quiz War',
-      subtitle: 'DecodeP Participation',
+      subtitle: 'DECODEP / Unstop',
       anchor: 'gemini-quiz-war',
-      aspectRatio: 1.437
+      aspectRatio: 1.424
     },
     {
       src: 'assets/certificates/nasa-space-apps-galactic-problem-solver.png',
@@ -98,6 +98,14 @@
       subtitle: 'Galactic Problem Solver · 2026',
       anchor: 'nasa-space-apps',
       aspectRatio: 1.294
+    },
+    {
+      src: 'assets/certificates/google-game-on-gemini.png',
+      alt: 'Google Game On Imagine the Impossible Certificate',
+      title: 'Google Game On',
+      subtitle: 'GSAP 2026 · Gemini Product Trial',
+      anchor: 'google-game-on',
+      aspectRatio: 1.378
     }
   ];
 

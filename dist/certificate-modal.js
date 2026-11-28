@@ -92,14 +92,14 @@ const CERTIFICATE_DETAILS = {
   },
   'hackerrank-orchestrate': {
     title: 'HACKERRANK ORCHESTRATE',
-    badge: 'FINAL RANK #1,134 (OUT OF 35,000+ DEVELOPERS)',
-    date: 'SEPTEMBER 2026',
+    badge: 'FINAL RANK #2,010 (OUT OF 4,094 PARTICIPANTS)',
+    date: 'OCTOBER 2026',
     issuer: 'HackerRank Global Challenge',
-    image: 'assets/certificates/hackerrank-orchestrate-rank-1134.png',
+    image: 'assets/certificates/hackerrank-orchestrate-rank-2010.png',
     hackathonName: 'HackerRank Orchestrate: Autonomous Agentic Challenge',
     category: 'Autonomous AI Agents & Algorithmic Orchestration',
     whatIDid: [
-      'Competed in a rigorous global competitive coding challenge with 35,000+ registered developers worldwide, finishing at #1,134 rank.',
+      'Competed in the October 2026 edition of HackerRank Orchestrate by architecting, building, and deploying an autonomous AI agent, securing global rank #2,010 out of 4,094 participants.',
       'Constructed algorithmic agent workflows that accurately parsed unstructured system data and triggered automated decisions.',
       'Passed multi-stage automated test suites evaluating execution efficiency, error resilience, and edge case recovery.'
     ],
@@ -154,15 +154,15 @@ const CERTIFICATE_DETAILS = {
     title: 'GEMINI QUIZ WAR',
     badge: 'TECHNICAL COMPETITION PARTICIPATION',
     date: '2026',
-    issuer: 'DecodeP Community',
+    issuer: 'DECODEP / Unstop',
     image: 'assets/certificates/gemini-quiz-war.png',
     hackathonName: 'Gemini Quiz War: AI & Cloud Computing Battle',
     category: 'AI Knowledge & Rapid Problem Solving',
     whatIDid: [
-      'Competed in a fast-paced timed technical competition assessing depth of knowledge across Google Gemini models, multimodal architecture, and AI development best practices.',
+      'Successfully participated in the Gemini Quiz War organized by DECODEP on Unstop, evaluating in-depth conceptual and technical knowledge of Google Gemini and modern AI architectures.',
       'Solved complex algorithmic questions and multimodal deployment scenarios under high-pressure competitive timers.'
     ],
-    techStack: ['Gemini Multimodal Models', 'AI Best Practices', 'Deep Learning Concepts', 'API Architecture']
+    techStack: ['Google Gemini', 'Multimodal LLMs', 'Deep Learning Concepts', 'API Architecture']
   },
   'nasa-space-apps': {
     title: 'NASA SPACE APPS CHALLENGE',
@@ -178,6 +178,21 @@ const CERTIFICATE_DETAILS = {
       'Earned the prestigious Galactic Problem Solver recognition from NASA organizers.'
     ],
     techStack: ['NASA Earth Observation Data', 'Python Data Science', 'Geospatial Analytics', 'Data Visualization', 'Collaborative Engineering']
+  },
+  'google-game-on': {
+    title: 'GOOGLE — GAME ON: IMAGINE THE IMPOSSIBLE',
+    badge: 'CERTIFICATE OF PARTICIPATION',
+    date: '22 NOVEMBER 2026',
+    issuer: 'Google Student Ambassador Program',
+    image: 'assets/certificates/google-game-on-gemini.png',
+    hackathonName: 'Game On: Imagine the Impossible Product Trial (GSAP 2026)',
+    category: 'Generative AI & Multimodal Game Design',
+    whatIDid: [
+      'Actively participated in the Product Trial organised under the Google Student Ambassador Program 2026, creating an original game concept using Gemini and bringing its world to life with Nano Banana.',
+      'Engineered interactive game prompts, character mechanics, and dynamic narrative generation powered by Gemini LLM multimodal reasoning.',
+      'Recognized for exceptional creativity, imagination, and technical enthusiasm throughout the challenge.'
+    ],
+    techStack: ['Google Gemini', 'Nano Banana', 'Prompt Engineering', 'Generative AI Game Design', 'Multimodal Systems']
   }
 };
 
