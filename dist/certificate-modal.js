@@ -1,8 +1,8 @@
 // Certificate Modal System: provides interactive detail dialog for certificates
 const CERTIFICATE_DETAILS = {
   'render-rush': {
-    title: 'RENDER RUSH — FIRST PLACE',
-    badge: 'WINNER / 1ST PLACE',
+    title: 'RENDER RUSH — SECOND PLACE',
+    badge: 'RUNNER UP / 2ND PLACE',
     date: '12–14 MARCH 2026',
     issuer: 'Kalam 2026 · Sri Shakthi Institute of Engineering and Technology',
     image: 'assets/certificates/kalam-render-rush-first-place.png',
@@ -11,7 +11,7 @@ const CERTIFICATE_DETAILS = {
     whatIDid: [
       'Engineered an ultra-fast, high-fidelity responsive user interface prototype under strict time constraints.',
       'Designed bespoke design systems, clean typography hierarchies, and intuitive user micro-interactions.',
-      'Delivered fully functional, interactive frontend components with clean architectural structure, winning 1st place across competing college teams.'
+      'Delivered fully functional, interactive frontend components with clean architectural structure, securing 2nd place across competing college teams.'
     ],
     techStack: ['Figma', 'HTML5', 'CSS Grid/Flexbox', 'Modern JavaScript', 'UI Architecture']
   },

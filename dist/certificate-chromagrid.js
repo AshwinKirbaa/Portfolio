@@ -4,8 +4,8 @@
     {
       id: 'render-rush',
       image: 'assets/certificates/kalam-render-rush-first-place.png',
-      title: 'RENDER RUSH — FIRST PLACE',
-      badge: '12–14 MARCH 2026 / WINNER',
+      title: 'RENDER RUSH — SECOND PLACE',
+      badge: '12–14 MARCH 2026 / 2ND PLACE',
       subtitle: 'Kalam 2026 · Sri Shakthi Institute',
       accent: '#ff8a4c',
       aspectRatio: '16 / 11'

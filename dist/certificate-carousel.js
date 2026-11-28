@@ -5,8 +5,8 @@
   const CERTIFICATE_ITEMS = [
     {
       src: 'assets/certificates/kalam-render-rush-first-place.png',
-      alt: 'Render Rush First Place Certificate',
-      title: 'Render Rush — First Place',
+      alt: 'Render Rush Second Place Certificate',
+      title: 'Render Rush — Second Place',
       subtitle: 'Kalam 2026 · Sri Shakthi',
       anchor: 'render-rush',
       aspectRatio: 1.444
