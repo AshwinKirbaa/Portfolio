@@ -52,9 +52,17 @@
       aspectRatio: 1.363
     },
     {
+      src: 'assets/certificates/hackerrank-orchestrate-rank-1134.png',
+      alt: 'HackerRank Orchestrate September Rank 1134 Certificate',
+      title: 'HackerRank Orchestrate (Sep)',
+      subtitle: 'Final Rank #1,134 · AI Agent',
+      anchor: 'hackerrank-orchestrate-sep',
+      aspectRatio: 1.469
+    },
+    {
       src: 'assets/certificates/hackerrank-orchestrate-rank-2010.png',
-      alt: 'HackerRank Orchestrate Rank 2010 Certificate',
-      title: 'HackerRank Orchestrate',
+      alt: 'HackerRank Orchestrate October Rank 2010 Certificate',
+      title: 'HackerRank Orchestrate (Oct)',
       subtitle: 'Final Rank #2,010 · AI Agent',
       anchor: 'hackerrank-orchestrate',
       aspectRatio: 1.469

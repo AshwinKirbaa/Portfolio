@@ -56,12 +56,21 @@
       aspectRatio: '16 / 11'
     },
     {
+      id: 'hackerrank-orchestrate-sep',
+      image: 'assets/certificates/hackerrank-orchestrate-rank-1134.png',
+      title: 'HACKERRANK ORCHESTRATE (SEP)',
+      badge: 'SEPTEMBER 2026 / RANK #1,134',
+      subtitle: 'Final Rank #1,134 · 3,062 Devs',
+      accent: '#00ea64',
+      aspectRatio: '16 / 11'
+    },
+    {
       id: 'hackerrank-orchestrate',
       image: 'assets/certificates/hackerrank-orchestrate-rank-2010.png',
-      title: 'HACKERRANK ORCHESTRATE',
+      title: 'HACKERRANK ORCHESTRATE (OCT)',
       badge: 'OCTOBER 2026 / RANK #2,010',
-      subtitle: 'Autonomous AI Agent Challenge',
-      accent: '#00ea64',
+      subtitle: 'Final Rank #2,010 · 4,094 Devs',
+      accent: '#20e3b2',
       aspectRatio: '16 / 11'
     },
     {

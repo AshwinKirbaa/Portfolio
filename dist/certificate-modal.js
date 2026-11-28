@@ -90,13 +90,28 @@ const CERTIFICATE_DETAILS = {
     ],
     techStack: ['Google Gemini API', 'Antigravity SDK', 'Prompt Engineering', 'Structured JSON Output', 'Python']
   },
+  'hackerrank-orchestrate-sep': {
+    title: 'HACKERRANK ORCHESTRATE — SEPTEMBER',
+    badge: 'FINAL RANK #1,134 (OUT OF 3,062 PARTICIPANTS)',
+    date: 'SEPTEMBER 2026',
+    issuer: 'HackerRank Global Challenge',
+    image: 'assets/certificates/hackerrank-orchestrate-rank-1134.png',
+    hackathonName: 'HackerRank Orchestrate: Autonomous Agent Challenge (September 2026)',
+    category: 'Autonomous AI Agents & Algorithmic Problem Solving',
+    whatIDid: [
+      'Competed in the inaugural September 2026 edition of HackerRank Orchestrate by architecting, building, and deploying an autonomous AI agent.',
+      'Secured a top global finish at Rank #1,134 out of 3,062 competing developers worldwide.',
+      'Passed rigorous automated challenge benchmarks evaluating multi-step reasoning, task execution accuracy, and API tool invocation.'
+    ],
+    techStack: ['Autonomous Agents', 'Algorithms', 'Python', 'LLM Prompt Chaining', 'Automated Problem Solving']
+  },
   'hackerrank-orchestrate': {
-    title: 'HACKERRANK ORCHESTRATE',
+    title: 'HACKERRANK ORCHESTRATE — OCTOBER',
     badge: 'FINAL RANK #2,010 (OUT OF 4,094 PARTICIPANTS)',
     date: 'OCTOBER 2026',
     issuer: 'HackerRank Global Challenge',
     image: 'assets/certificates/hackerrank-orchestrate-rank-2010.png',
-    hackathonName: 'HackerRank Orchestrate: Autonomous Agentic Challenge',
+    hackathonName: 'HackerRank Orchestrate: Autonomous Agentic Challenge (October 2026)',
     category: 'Autonomous AI Agents & Algorithmic Orchestration',
     whatIDid: [
       'Competed in the October 2026 edition of HackerRank Orchestrate by architecting, building, and deploying an autonomous AI agent, securing global rank #2,010 out of 4,094 participants.',
