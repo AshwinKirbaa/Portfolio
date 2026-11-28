@@ -114,6 +114,14 @@
       subtitle: 'GSAP 2026 · Gemini Product Trial',
       anchor: 'google-game-on',
       aspectRatio: 1.378
+    },
+    {
+      src: 'assets/certificates/naukri-campus-ai-prompt-learning-journey.png',
+      alt: 'Naukri Campus AI Prompt Learning Journey Certificate',
+      title: 'Naukri Campus AI',
+      subtitle: 'AI Prompt Learning Journey · 2026',
+      anchor: 'naukri-campus-ai',
+      aspectRatio: 1.288
     }
   ];
 

@@ -208,6 +208,21 @@ const CERTIFICATE_DETAILS = {
       'Recognized for exceptional creativity, imagination, and technical enthusiasm throughout the challenge.'
     ],
     techStack: ['Google Gemini', 'Nano Banana', 'Prompt Engineering', 'Generative AI Game Design', 'Multimodal Systems']
+  },
+  'naukri-campus-ai': {
+    title: 'NAUKRI CAMPUS — AI PROMPT LEARNING JOURNEY',
+    badge: 'COURSE CERTIFICATION · ID: 6b0aa2ffa7578b32dc0cf263',
+    date: '28 NOVEMBER 2026',
+    issuer: 'Naukri Campus',
+    image: 'assets/certificates/naukri-campus-ai-prompt-learning-journey.png',
+    hackathonName: 'Naukri Campus: AI Prompt Learning Journey (All Levels)',
+    category: 'Generative AI & Advanced Prompt Engineering',
+    whatIDid: [
+      'Successfully completed all levels of the AI Prompt Learning Journey curated by Naukri Campus, mastering prompt fundamentals for clear, accurate, and reliable AI outputs.',
+      'Designed structured step-by-step prompt pipelines and agentic workflows to decompose and execute complex reasoning tasks.',
+      'Applied advanced prompt strategies including few-shot prompting, system steering, and real-world AI tool integration across academic and professional engineering use cases.'
+    ],
+    techStack: ['Prompt Engineering', 'Structured Workflows', 'Generative AI Tools', 'System Steering', 'Applied AI Workflows']
   }
 };
 

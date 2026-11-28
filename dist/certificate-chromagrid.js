@@ -126,6 +126,15 @@
       subtitle: 'Google Student Ambassador Program',
       accent: '#4285f4',
       aspectRatio: '16 / 11'
+    },
+    {
+      id: 'naukri-campus-ai',
+      image: 'assets/certificates/naukri-campus-ai-prompt-learning-journey.png',
+      title: 'NAUKRI CAMPUS — AI PROMPT',
+      badge: '28 NOVEMBER 2026 / CERTIFIED',
+      subtitle: 'Naukri Campus · AI Prompt Journey',
+      accent: '#0a66c2',
+      aspectRatio: '16 / 11'
     }
   ];
 
