@@ -922,27 +922,79 @@
 }
 
 /* LinkedIn Authentic Card */
+.macbook__app-view[data-view="linkedin"] {
+  background: #f3f2ef;
+}
+
+.inlaptop-li-container {
+  padding: 12px 16px 20px;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
 .inlaptop-li-card {
   background: #ffffff;
   color: #191919;
   border: 1px solid #e0e0e0;
   border-radius: 10px;
   overflow: hidden;
-  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.2);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+}
+
+.inlaptop-li-banner-wrap {
+  position: relative;
+  width: 100%;
 }
 
 .inlaptop-li-banner {
   width: 100%;
-  height: 120px;
+  height: 115px;
   object-fit: cover;
   display: block;
   background: #021226;
 }
 
+.li-pencil-btn {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  cursor: pointer;
+  color: #5e5e5e;
+  transition: background 0.15s;
+}
+
+.li-pencil-btn:hover {
+  background: rgba(0, 0, 0, 0.08);
+}
+
+.li-pencil-banner {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: #ffffff;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+.li-pencil-banner:hover {
+  background: #f3f2ef;
+}
+
 .inlaptop-li-header {
-  padding: 0 24px 20px;
+  padding: 0 20px 18px;
   position: relative;
   background: #ffffff;
+}
+
+.inlaptop-li-top-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  position: relative;
+  margin-top: -48px;
 }
 
 .inlaptop-li-avatar-wrap {
@@ -951,47 +1003,55 @@
   border-radius: 50%;
   border: 4px solid #ffffff;
   overflow: hidden;
-  margin-top: -54px;
   background: #ffffff;
   position: relative;
   z-index: 5;
   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+  flex-shrink: 0;
 }
 
 .inlaptop-li-avatar-wrap img {
   width: 100%;
   height: 100%;
   object-fit: cover;
+  border-radius: 50%;
   display: block;
 }
 
+.li-pencil-header {
+  background: transparent;
+  margin-top: 54px;
+}
+
 .inlaptop-li-details {
-  margin-top: 12px;
+  margin-top: 8px;
 }
 
 .inlaptop-li-main-row {
   display: flex;
   justify-content: space-between;
   align-items: flex-start;
-  gap: 16px;
+  gap: 14px;
 }
 
 .inlaptop-li-text-col {
   flex: 1;
+  min-width: 0;
 }
 
 .inlaptop-li-text-col h4 {
   margin: 0;
-  font-size: 19px;
+  font-size: 18px;
   font-weight: 700;
   color: #191919;
   display: flex;
   align-items: center;
   gap: 6px;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
 }
 
 .li-pronoun {
-  font-size: 11px;
+  font-size: 12px;
   color: #666666;
   font-weight: normal;
   margin-left: 2px;
@@ -999,24 +1059,32 @@
 
 .li-shield-icon {
   color: #666666;
+  flex-shrink: 0;
 }
 
 .inlaptop-li-details .li-sub {
   margin: 4px 0 2px;
-  font-size: 12px;
+  font-size: 11.5px;
   color: #191919;
-  line-height: 1.4;
+  line-height: 1.35;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
 }
 
 .inlaptop-li-details .li-loc {
-  margin: 4px 0 2px;
+  margin: 3px 0 2px;
   font-size: 11px;
   color: #666666;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
 }
 
 .li-contact-link {
   color: #0a66c2;
   font-weight: 600;
+  text-decoration: none;
+}
+
+.li-contact-link:hover {
+  text-decoration: underline;
 }
 
 .inlaptop-li-details .li-conn {
@@ -1024,29 +1092,39 @@
   font-size: 11.5px;
   color: #0a66c2;
   font-weight: 600;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
 }
 
 .inlaptop-li-org-col {
   display: flex;
   align-items: center;
   gap: 8px;
-  max-width: 180px;
-  font-size: 11px;
+  max-width: 175px;
+  font-size: 10.5px;
   font-weight: 600;
   color: #191919;
   line-height: 1.3;
+  text-decoration: none;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+.inlaptop-li-org-col:hover span {
+  color: #0a66c2;
+  text-decoration: underline;
 }
 
 .li-org-logo {
   width: 28px;
-  height: auto;
+  height: 28px;
+  object-fit: contain;
   flex-shrink: 0;
 }
 
 .inlaptop-li-actions {
   display: flex;
   gap: 8px;
-  margin-top: 14px;
+  margin-top: 12px;
+  align-items: center;
 }
 
 .li-btn-primary {
@@ -1058,6 +1136,16 @@
   font-size: 12px;
   font-weight: 600;
   cursor: pointer;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.15s;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+.li-btn-primary:hover {
+  background: #004182;
 }
 
 .li-btn-secondary {
@@ -1065,10 +1153,22 @@
   color: #0a66c2;
   border: 1px solid #0a66c2;
   border-radius: 16px;
-  padding: 5px 14px;
+  padding: 4px 13px;
   font-size: 12px;
   font-weight: 600;
   cursor: pointer;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: 0.15s;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+.li-btn-secondary:hover {
+  background: rgba(10, 102, 194, 0.08);
+  border-color: #004182;
+  color: #004182;
 }
 
 .li-btn-circle {
@@ -1079,9 +1179,18 @@
   width: 28px;
   height: 28px;
   font-size: 10px;
-  display: grid;
-  place-items: center;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
   cursor: pointer;
+  transition: 0.15s;
+  padding: 0;
+}
+
+.li-btn-circle:hover {
+  background: rgba(0, 0, 0, 0.05);
+  border-color: #191919;
+  color: #191919;
 }
 
 /* X Authentic Profile & Tweet */
