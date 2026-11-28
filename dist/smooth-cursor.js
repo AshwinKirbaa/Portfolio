@@ -83,7 +83,7 @@
   }, { passive: true });
 
   addEventListener('pointerover', (event) => {
-    cursor.classList.toggle('is-interactive', Boolean(event.target.closest('a, button, [role="button"], input, textarea, select, summary')));
+    cursor.classList.toggle('is-interactive', Boolean(event.target.closest('a, button, [role="button"], input, textarea, select, summary, .chroma-card, .achievement, .proof-card, .milestone, [data-card-index], .circular-carousel__card, [data-interactive]')));
     scheduleRender();
   }, { passive: true });
 

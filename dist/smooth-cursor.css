@@ -1,12 +1,6 @@
 @media (hover: hover) and (pointer: fine) {
   html.smooth-cursor-enabled,
-  html.smooth-cursor-enabled body,
-  html.smooth-cursor-enabled a,
-  html.smooth-cursor-enabled button,
-  html.smooth-cursor-enabled [role="button"],
-  html.smooth-cursor-enabled input,
-  html.smooth-cursor-enabled textarea,
-  html.smooth-cursor-enabled select {
+  html.smooth-cursor-enabled * {
     cursor: none !important;
   }
 
