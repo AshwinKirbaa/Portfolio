@@ -223,6 +223,21 @@ const CERTIFICATE_DETAILS = {
       'Applied advanced prompt strategies including few-shot prompting, system steering, and real-world AI tool integration across academic and professional engineering use cases.'
     ],
     techStack: ['Prompt Engineering', 'Structured Workflows', 'Generative AI Tools', 'System Steering', 'Applied AI Workflows']
+  },
+  'simplilearn-genai-studio': {
+    title: 'GOOGLE CLOUD — INTRODUCTION TO GENERATIVE AI STUDIO',
+    badge: 'COURSE CERTIFICATION · CODE: 11096129',
+    date: '29 NOVEMBER 2026',
+    issuer: 'Google Cloud & Simplilearn SkillUP',
+    image: 'assets/certificates/google-cloud-generative-ai-studio-simplilearn.png',
+    hackathonName: 'Introduction to Generative AI Studio (Google Cloud via Simplilearn)',
+    category: 'Cloud AI & Foundation Model Engineering',
+    whatIDid: [
+      'Successfully completed the specialized online course on Google Cloud Generative AI Studio delivered by Simplilearn SkillUP.',
+      'Explored foundation model architectures, generative AI lifecycle, model tuning options, and enterprise prompt design methodologies.',
+      'Learned end-to-end implementation workflows in Vertex AI / Generative AI Studio for multimodal prompts, model parameter tuning, and responsible AI guardrails.'
+    ],
+    techStack: ['Google Cloud', 'Generative AI Studio', 'Vertex AI', 'Foundation Models', 'Prompt Design', 'Responsible AI']
   }
 };
 

@@ -135,6 +135,15 @@
       subtitle: 'Naukri Campus · AI Prompt Journey',
       accent: '#0a66c2',
       aspectRatio: '16 / 11'
+    },
+    {
+      id: 'simplilearn-genai-studio',
+      image: 'assets/certificates/google-cloud-generative-ai-studio-simplilearn.png',
+      title: 'GOOGLE CLOUD — GENAI STUDIO',
+      badge: '29 NOVEMBER 2026 / COURSE',
+      subtitle: 'Simplilearn SkillUP · Google Cloud',
+      accent: '#ea4335',
+      aspectRatio: '16 / 11'
     }
   ];
 

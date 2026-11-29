@@ -122,6 +122,14 @@
       subtitle: 'AI Prompt Learning Journey · 2026',
       anchor: 'naukri-campus-ai',
       aspectRatio: 1.288
+    },
+    {
+      src: 'assets/certificates/google-cloud-generative-ai-studio-simplilearn.png',
+      alt: 'Google Cloud Introduction to Generative AI Studio Certificate',
+      title: 'Generative AI Studio',
+      subtitle: 'Google Cloud · Simplilearn 2026',
+      anchor: 'simplilearn-genai-studio',
+      aspectRatio: 1.436
     }
   ];
 
