@@ -110,6 +110,15 @@
       aspectRatio: '16 / 11'
     },
     {
+      id: 'langchain-essentials',
+      image: 'assets/certificates/langchain-essentials-python.png',
+      title: 'LANGCHAIN ESSENTIALS — PYTHON',
+      badge: '4 DECEMBER 2026 / ID ZZKIMP7OOE',
+      subtitle: 'LangChain Academy · Course Completed',
+      accent: '#10b981',
+      aspectRatio: '16 / 11'
+    },
+    {
       id: 'frontend-react',
       image: 'assets/certificates/hackerrank-frontend-react.png',
       title: 'FRONTEND DEVELOPER — REACT',

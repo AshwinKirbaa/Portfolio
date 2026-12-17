@@ -100,6 +100,14 @@
       aspectRatio: 1.414
     },
     {
+      src: 'assets/certificates/langchain-essentials-python.png',
+      alt: 'LangChain Academy Quickstart LangChain Essentials Python Certificate',
+      title: 'LangChain Essentials',
+      subtitle: 'LangChain Academy · Python',
+      anchor: 'langchain-essentials',
+      aspectRatio: 1.414
+    },
+    {
       src: 'assets/certificates/hackerrank-frontend-react.png',
       alt: 'HackerRank Frontend Developer React Certificate',
       title: 'Frontend Developer',

@@ -180,6 +180,21 @@ const CERTIFICATE_DETAILS = {
     ],
     techStack: ['Generative AI', 'AI Literacy', 'Prompting']
   },
+  'langchain-essentials': {
+    title: 'QUICKSTART: LANGCHAIN ESSENTIALS — PYTHON',
+    badge: 'CERTIFICATE ID: ZZKIMP7OOE',
+    date: '4 DECEMBER 2026',
+    issuer: 'LangChain Academy',
+    image: 'assets/certificates/langchain-essentials-python.png',
+    hackathonName: 'Quickstart: LangChain Essentials - Python',
+    category: 'LLM Engineering & Agent Frameworks',
+    whatIDid: [
+      'Completed the Quickstart: LangChain Essentials - Python course at LangChain Academy.',
+      'Built LLM-powered chains, structured outputs, and tool-calling workflows using LangChain in Python.',
+      'Verified credential issued 2026-12-04 (valid through 2028-12-03, ID: zzkimp7ooe).'
+    ],
+    techStack: ['LangChain', 'Python', 'LLMs', 'Prompt Templates', 'Tool Calling']
+  },
   'frontend-react': {
     title: 'FRONTEND DEVELOPER — REACT',
     badge: 'OFFICIAL ROLE CERTIFICATION',
