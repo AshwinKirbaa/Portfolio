@@ -68,6 +68,38 @@
       aspectRatio: 1.469
     },
     {
+      src: 'assets/certificates/hackerrank-orchestrate-rank-281.jpg',
+      alt: 'HackerRank Orchestrate December Rank 281 Certificate',
+      title: 'HackerRank Orchestrate (Dec)',
+      subtitle: 'Final Rank #281 · AI Agent',
+      anchor: 'hackerrank-orchestrate-dec',
+      aspectRatio: 1.469
+    },
+    {
+      src: 'assets/certificates/edvyro-full-stack-internship.jpg',
+      alt: 'Edvyro Full Stack Development Internship Certificate',
+      title: 'Edvyro Internship',
+      subtitle: 'Full Stack Development · 5 Tasks',
+      anchor: 'edvyro-internship',
+      aspectRatio: 1.414
+    },
+    {
+      src: 'assets/certificates/thiranex-full-stack-internship.jpg',
+      alt: 'Thiranex Full Stack Development Internship Certificate',
+      title: 'Thiranex Internship',
+      subtitle: 'Full Stack Development · Achievement',
+      anchor: 'thiranex-internship',
+      aspectRatio: 1.414
+    },
+    {
+      src: 'assets/certificates/simplilearn-skillquest-genai-literacy.jpg',
+      alt: 'Simplilearn SkillQuest Generative AI Literacy Certificate',
+      title: 'SkillQuest: GenAI Literacy',
+      subtitle: 'Simplilearn SkillUp · Cert 90470973',
+      anchor: 'simplilearn-genai-literacy',
+      aspectRatio: 1.414
+    },
+    {
       src: 'assets/certificates/hackerrank-frontend-react.png',
       alt: 'HackerRank Frontend Developer React Certificate',
       title: 'Frontend Developer',

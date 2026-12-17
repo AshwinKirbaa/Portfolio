@@ -74,6 +74,42 @@
       aspectRatio: '16 / 11'
     },
     {
+      id: 'hackerrank-orchestrate-dec',
+      image: 'assets/certificates/hackerrank-orchestrate-rank-281.jpg',
+      title: 'HACKERRANK ORCHESTRATE (DEC)',
+      badge: 'DECEMBER 2026 / RANK #281',
+      subtitle: 'Final Rank #281 · 4,459 Devs',
+      accent: '#00ea64',
+      aspectRatio: '16 / 11'
+    },
+    {
+      id: 'edvyro-internship',
+      image: 'assets/certificates/edvyro-full-stack-internship.jpg',
+      title: 'EDVYRO — FULL STACK INTERNSHIP',
+      badge: '21 NOV – 6 DEC 2026 / COMPLETION',
+      subtitle: '5-Task Virtual Internship · Full Stack',
+      accent: '#3b82f6',
+      aspectRatio: '16 / 11'
+    },
+    {
+      id: 'thiranex-internship',
+      image: 'assets/certificates/thiranex-full-stack-internship.jpg',
+      title: 'THIRANEX — FULL STACK INTERNSHIP',
+      badge: '12 NOV – 11 DEC 2026 / ACHIEVEMENT',
+      subtitle: 'Full Stack Development Internship',
+      accent: '#1d4ed8',
+      aspectRatio: '16 / 11'
+    },
+    {
+      id: 'simplilearn-genai-literacy',
+      image: 'assets/certificates/simplilearn-skillquest-genai-literacy.jpg',
+      title: 'SKILLQUEST — GENAI LITERACY',
+      badge: '9 DECEMBER 2026 / CERT 90470973',
+      subtitle: 'Simplilearn SkillUp · Verified Assessment',
+      accent: '#f59e0b',
+      aspectRatio: '16 / 11'
+    },
+    {
       id: 'frontend-react',
       image: 'assets/certificates/hackerrank-frontend-react.png',
       title: 'FRONTEND DEVELOPER — REACT',

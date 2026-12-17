@@ -120,6 +120,66 @@ const CERTIFICATE_DETAILS = {
     ],
     techStack: ['Autonomous Agents', 'Algorithms', 'Python', 'System Architecture', 'Complex Problem Solving']
   },
+  'hackerrank-orchestrate-dec': {
+    title: 'HACKERRANK ORCHESTRATE — DECEMBER',
+    badge: 'FINAL RANK #281 (OUT OF 4,459 PARTICIPANTS)',
+    date: 'DECEMBER 2026',
+    issuer: 'HackerRank Global Challenge',
+    image: 'assets/certificates/hackerrank-orchestrate-rank-281.jpg',
+    hackathonName: 'HackerRank Orchestrate: Autonomous Agent Challenge (December 2026)',
+    category: 'Autonomous AI Agents & Algorithmic Orchestration',
+    whatIDid: [
+      'Competed in the December 2026 edition of HackerRank Orchestrate by building and deploying an autonomous AI agent.',
+      'Achieved a top global finish at Rank #281 out of 4,459 competing developers worldwide.',
+      'Passed multi-stage automated evaluation benchmarks testing agent reasoning, tool use, and execution reliability.'
+    ],
+    techStack: ['Autonomous Agents', 'Algorithms', 'Python', 'LLM Orchestration', 'Automated Problem Solving']
+  },
+  'edvyro-internship': {
+    title: 'EDVYRO — FULL STACK INTERNSHIP',
+    badge: 'CREDENTIAL ID: EDV-NOV26TODEC26-359',
+    date: '21 NOV – 6 DEC 2026',
+    issuer: 'Edvyro (MSME Registered)',
+    image: 'assets/certificates/edvyro-full-stack-internship.jpg',
+    hackathonName: '5-Task Virtual Internship Programme in Full Stack Development',
+    category: 'Full Stack Web Development',
+    whatIDid: [
+      'Completed the 5-task virtual internship programme in Full Stack Development.',
+      'Built and delivered end-to-end web application features spanning frontend UI and backend logic.',
+      'Verified credential issued by Edvyro (Credential ID: EDV-NOV26TODEC26-359).'
+    ],
+    techStack: ['Full Stack Development', 'Frontend', 'Backend', 'Web Engineering']
+  },
+  'thiranex-internship': {
+    title: 'THIRANEX — FULL STACK INTERNSHIP',
+    badge: 'VERIFIED CERTIFICATE ID: THX-NOV1226-113',
+    date: '12 NOV – 11 DEC 2026',
+    issuer: 'Thiranex EduTech LLP (MSME Registered)',
+    image: 'assets/certificates/thiranex-full-stack-internship.jpg',
+    hackathonName: 'Full Stack Development Internship Programme',
+    category: 'Full Stack Web Development',
+    whatIDid: [
+      'Successfully completed a one-month internship in Full Stack Development from 12 Nov 2026 to 11 Dec 2026.',
+      'Developed full-stack web solutions applying modern frontend and backend engineering practices.',
+      'Awarded Certificate of Achievement by Thiranex (ID: THX-NOV1226-113).'
+    ],
+    techStack: ['Full Stack Development', 'Web Architecture', 'Frontend', 'Backend']
+  },
+  'simplilearn-genai-literacy': {
+    title: 'SKILLQUEST — GENERATIVE AI LITERACY',
+    badge: 'CERTIFICATE NO: 90470973',
+    date: '9 DECEMBER 2026',
+    issuer: 'Simplilearn SkillUp',
+    image: 'assets/certificates/simplilearn-skillquest-genai-literacy.jpg',
+    hackathonName: 'SkillQuest — Generative AI Literacy Assessment',
+    category: 'Generative AI & Foundational Literacy',
+    whatIDid: [
+      'Passed the Simplilearn SkillQuest Generative AI Literacy assessment.',
+      'Demonstrated foundational knowledge of generative AI concepts, capabilities, and practical applications.',
+      'Earned verified Certificate of Accomplishment (Certificate No: 90470973).'
+    ],
+    techStack: ['Generative AI', 'AI Literacy', 'Prompting']
+  },
   'frontend-react': {
     title: 'FRONTEND DEVELOPER — REACT',
     badge: 'OFFICIAL ROLE CERTIFICATION',
